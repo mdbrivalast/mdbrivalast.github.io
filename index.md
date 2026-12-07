@@ -22,6 +22,7 @@ Cas d'études - Portfolio :
 * https://github.com/mdbrivalast/capstone-ftth-qs-antilles
 
 -> Fondamentaux d'Azure	: https://coursera.org/share/e4b3fa8b498ef185489eb7ec9503c610
+
 -> En cours parcours structuré via Anthropic Academy (~15–20 h : AI Fluency, Cowork, Claude Code, Agent Skills, Subagents, API/MCP).
 
 ---

@@ -1,6 +1,6 @@
 # À propos de moi - About me
 
-## FRANCAIS / FRENCH - CV DETAILLE en FRANCAIS [https://github.com/mdbrivalast/mdbrivalast.github.io/blob/main/cv-fr.md] ICI 
+## FRANCAIS / FRENCH - [CV DETAILLE en FRANCAIS ICI] (https://github.com/mdbrivalast/mdbrivalast.github.io/blob/main/cv-fr.md) 
 Solide bagage technique en génie logiciel, en fibre optique et en systèmes nautiques/embarqués
 Passé en gestion de configuration logicielle / SCM (CVS, ClearCase, Synergy), forte culture de la traçabilité et du versionnement, 
 que j'essaie de transposer sur la qualité/nettoyage des données

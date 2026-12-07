@@ -1,6 +1,6 @@
 # À propos de moi - About me
 
-## FRANCAIS / FRENCH - CV DETAILLE en FRANCAIS ICI 
+## FRANCAIS / FRENCH - CV DETAILLE en FRANCAIS [https://github.com/mdbrivalast/mdbrivalast.github.io/blob/main/cv-fr.md] ICI 
 Solide bagage technique en génie logiciel, en fibre optique et en systèmes nautiques/embarqués
 Passé en gestion de configuration logicielle / SCM (CVS, ClearCase, Synergy), forte culture de la traçabilité et du versionnement, 
 que j'essaie de transposer sur la qualité/nettoyage des données
@@ -16,7 +16,8 @@ Possède également une expérience en infographie 2D/3D et en traduction techni
 Apprentissages en cours :
 Data Analyse et Data Engineering 
 
--> Google Data Analytics	: https://coursera.org/share/8a8bc0add55288c8422ec9d1e9281d7d 
+-> Google Data Analytics	: https://coursera.org/share/8a8bc0add55288c8422ec9d1e9281d7d
+
 Cas d'études - Portfolio : 
 * https://github.com/mdbrivalast/capstone-ftth-antilles
 * https://github.com/mdbrivalast/capstone-ftth-qs-antilles

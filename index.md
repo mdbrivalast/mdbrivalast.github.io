@@ -2,7 +2,8 @@
 
 ## FRANCAIS / FRENCH - CV DETAILLE en FRANCAIS ICI 
 Solide bagage technique en génie logiciel, en fibre optique et en systèmes nautiques/embarqués
-Passé en gestion de configuration logicielle / SCM (CVS, ClearCase, Synergy), forte culture de la traçabilité et du versionnement, que j'essaue de transposer sur la qualité/nettoyage des données
+Passé en gestion de configuration logicielle / SCM (CVS, ClearCase, Synergy), forte culture de la traçabilité et du versionnement, 
+que j'essaie de transposer sur la qualité/nettoyage des données
 Expériences antérieures en ingénierie logicielle chez STMicroelectronics, Mentor Graphics et Lucent
 Intervient dans les domaines de la rédaction technique, des outils de développement et d’analyse, ainsi que dans des secteurs de niche requérant une expertise pointue (rédaction technique liée à la fibre optique, services maritimes/nautiques)
 Vis sur un bateau
@@ -16,9 +17,9 @@ Apprentissages en cours :
 Data Analyse et Data Engineering 
 
 -> Google Data Analytics	: https://coursera.org/share/8a8bc0add55288c8422ec9d1e9281d7d 
-Cas d'études - Portfolio :
-https://github.com/mdbrivalast/capstone-ftth-antilles
-https://github.com/mdbrivalast/capstone-ftth-qs-antilles
+Cas d'études - Portfolio : 
+* https://github.com/mdbrivalast/capstone-ftth-antilles
+* https://github.com/mdbrivalast/capstone-ftth-qs-antilles
 
 -> Fondamentaux d'Azure	: https://coursera.org/share/e4b3fa8b498ef185489eb7ec9503c610
 -> En cours parcours structuré via Anthropic Academy (~15–20 h : AI Fluency, Cowork, Claude Code, Agent Skills, Subagents, API/MCP).
